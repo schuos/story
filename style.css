@@ -1,0 +1,113 @@
+body.home{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+    
+
+    a.wakeup{
+        color:rgb(153, 153, 153);
+        text-decoration: none;  
+    }
+    a.wakeup:hover{
+            text-decoration: underline;
+        }
+
+    a.eat{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.eat:hover{
+        text-decoration: underline;
+    }
+
+}
+
+body.eat{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+body.wakeup{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    
+    a.wakeup2{
+        color:rgb(153, 153, 153);
+        text-decoration: none;  
+    }
+    a.wakeup2:hover{
+            text-decoration: underline;
+        }
+
+    a.eat{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.eat:hover{
+        text-decoration: underline;
+    }
+
+}
+
+body.wakeup2{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    
+    a.burnt{
+        color:rgb(153, 153, 153);
+        text-decoration: none;  
+    }
+    a.burnt:hover{
+            text-decoration: underline;
+        }
+
+    a.edible{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.edible:hover{
+        text-decoration: underline;
+    }
+
+}
+
+body.burnt{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+    
+    a.dog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.dog:hover{
+        text-decoration: underline;
+    }
+}
+
