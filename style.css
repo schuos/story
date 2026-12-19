@@ -82,11 +82,11 @@ body.save
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
 
-    a.dog2{
+    a.dog{
         color:rgb(153, 153, 153);
         text-decoration: none;  
     }
-    a.dog2:hover{
+    a.dog:hover{
             text-decoration: underline;
         }
 
