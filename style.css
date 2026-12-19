@@ -182,7 +182,14 @@ body.burnt{
     a.dog2:hover{
         text-decoration: underline;
     }
+
 }
+
+.img2 {
+    display: block;
+    margin: auto;
+    margin-bottom: 100px;
+    }
 /*-------------------------------------------------------------------------*/
 body.yum{
     background-color: rgb(73, 73, 73);;
@@ -428,7 +435,7 @@ body.dog{
 /*-------------------------------------------------------------------------*/
 
    body.storm {
-    background-color:black;
+    background-color: rgb(73, 73, 73);
     color:white;
     min-height:100vh;
     margin:0;
@@ -658,4 +665,24 @@ body.dog2{
         text-decoration: underline;
     }
 
+}
+/*--------------------------------------------------------------------------------------------------------------------*/
+
+ body.index {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+
+    a.home{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.home:hover{
+        text-decoration: underline;
+    }
 }
