@@ -82,11 +82,11 @@ body.save
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
 
-    a.dog{
+    a.dog2{
         color:rgb(153, 153, 153);
         text-decoration: none;  
     }
-    a.dog:hover{
+    a.dog2:hover{
             text-decoration: underline;
         }
 
@@ -157,11 +157,11 @@ body.edible{
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
     
-    a.dog{
+    a.eat{
         color:rgb(153, 153, 153);
         text-decoration: none;
     }
-    a.dog:hover{
+    a.eat:hover{
         text-decoration: underline;
     }
 }
@@ -175,11 +175,11 @@ body.burnt{
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
     
-    a.dog{
+    a.dog2{
         color:rgb(153, 153, 153);
         text-decoration: none;
     }
-    a.dog:hover{
+    a.dog2:hover{
         text-decoration: underline;
     }
 }
@@ -193,11 +193,11 @@ body.yum{
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
 
-    a.dog{
+    a.dog2{
         color:rgb(153, 153, 153);
         text-decoration: none;
     }
-    a.dog:hover{
+    a.dog2:hover{
         text-decoration: underline;
     }
 }
@@ -329,19 +329,19 @@ body.dog{
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
 
-    a.storm{
+    a.give{
         color:rgb(153, 153, 153);
         text-decoration: none;
     }
-    a.storm:hover{
+    a.give:hover{
         text-decoration: underline;
     }
 
-    a.wind{
+    a.step{
         color:rgb(153, 153, 153);
         text-decoration: none;
     }
-    a.wind:hover{
+    a.step:hover{
         text-decoration: underline;
     }
 
@@ -446,6 +446,7 @@ body.dog{
 }
 
 /*-------------------------------------------------------------------------*/
+
  body.wind {
     background-color:black;
     color:white;
@@ -462,4 +463,199 @@ body.dog{
     a.notsatisfied:hover{
         text-decoration: underline;
     }
+}
+
+/*-------------------------------------------------------------------------*/
+
+ body.step {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.wind{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.wind:hover{
+        text-decoration: underline;
+    }
+
+    
+    a.no{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.no:hover{
+        text-decoration: underline;
+    }
+}
+
+ body.sure{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.end{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.end:hover{
+        text-decoration: underline;
+    }
+}
+
+
+ body.end{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.index{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.index:hover{
+        text-decoration: underline;
+    }
+}
+
+/*--------------------------------------------------------------------------------------------------------------------*/
+
+body.dog2{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.savedog2{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.savedog2:hover{
+        text-decoration: underline;
+    }
+
+    a.nodog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.nodog:hover{
+        text-decoration: underline;
+    }
+}
+
+
+ body.give2{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.notsatisfied{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.notsatisfied:hover{
+        text-decoration: underline;
+    }
+}
+
+
+ body.no{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.end{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.end:hover{
+        text-decoration: underline;
+    }
+}
+
+ body.savedog2{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.window2{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.window2:hover{
+        text-decoration: underline;
+    }
+
+    a.nodog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.nodog:hover{
+        text-decoration: underline;
+    }
+
+ }
+
+ 
+   body.window2 {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.give2{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.give2:hover{
+        text-decoration: underline;
+    }
+
+    a.step{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.step:hover{
+        text-decoration: underline;
+    }
+
+    a.talk{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.talk:hover{
+        text-decoration: underline;
+    }
+
 }
