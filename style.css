@@ -27,7 +27,7 @@ body.home{
 }
 /*-------------------------------------------------------------------------*/
 body.eat{
-    background-color:rgb(0, 0, 0);
+    background-color:rgb(73, 73, 73);
     color:white;
     min-height:100vh;
     margin:0;
@@ -74,7 +74,7 @@ body.yum{
 
 body.save
 {
-    background-color:rgb(0, 0, 0);
+    background-color: rgb(73, 73, 73);
     color:white;
     min-height:100vh;
     margin:0;
@@ -185,7 +185,7 @@ body.burnt{
 }
 /*-------------------------------------------------------------------------*/
 body.yum{
-    background-color:black;
+    background-color: rgb(73, 73, 73);;
     color:white;
     min-height:100vh;
     margin:0;
@@ -205,7 +205,7 @@ body.yum{
 /*-------------------------------------------------------------------------*/
 
 body.dog{
-    background-color:black;
+    background-color: rgb(73, 73, 73);;
     color:white;
     min-height:100vh;
     margin:0;
@@ -232,7 +232,7 @@ body.dog{
 
 /*-------------------------------------------------------------------------*/
     body.savedog{
-    background-color:black;
+    background-color: rgb(73, 73, 73);;
     color:white;
     min-height:100vh;
     margin:0;
@@ -260,7 +260,7 @@ body.dog{
 /*-------------------------------------------------------------------------*/
 
    body.nodog{
-    background-color:black;
+    background-color: rgb(0, 0, 0);
     color:white;
     min-height:100vh;
     margin:0;
@@ -448,8 +448,8 @@ body.dog{
 /*-------------------------------------------------------------------------*/
 
  body.wind {
-    background-color:black;
-    color:white;
+    background-color:rgb(244, 244, 244);
+    color:rgb(0, 0, 0);
     min-height:100vh;
     margin:0;
     display:grid;
@@ -534,7 +534,7 @@ body.dog{
 /*--------------------------------------------------------------------------------------------------------------------*/
 
 body.dog2{
-    background-color:black;
+    background-color: rgb(73, 73, 73);
     color:white;
     min-height:100vh;
     margin:0;
@@ -561,8 +561,8 @@ body.dog2{
 
 
  body.give2{
-    background-color:black;
-    color:white;
+    background-color:rgb(244, 244, 244);
+    color:rgb(0, 0, 0);
     min-height:100vh;
     margin:0;
     display:grid;
