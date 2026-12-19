@@ -25,9 +25,9 @@ body.home{
     }
 
 }
-
+/*-------------------------------------------------------------------------*/
 body.eat{
-    background-color:black;
+    background-color:rgb(0, 0, 0);
     color:white;
     min-height:100vh;
     margin:0;
@@ -35,8 +35,63 @@ body.eat{
     place-items:center;
     font-family: 'Courier New', Courier, monospace;
 
+    a.save{
+        color:rgb(153, 153, 153);
+        text-decoration: none;  
+    }
+    a.save:hover{
+            text-decoration: underline;
+        }
+
+    a.yum{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.yum:hover{
+        text-decoration: underline;
+    }
+
+}
+/*-------------------------------------------------------------------------*/
+body.yum{
+    background-color:rgb(0, 0, 0);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.dog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;  
+    }
+    a.dog:hover{
+            text-decoration: underline;
+        }
+
 }
 
+body.save
+{
+    background-color:rgb(0, 0, 0);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.dog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;  
+    }
+    a.dog:hover{
+            text-decoration: underline;
+        }
+
+}
+/*-------------------------------------------------------------------------*/
 body.wakeup{
     background-color:black;
     color:white;
@@ -64,7 +119,7 @@ body.wakeup{
     }
 
 }
-
+/*-------------------------------------------------------------------------*/
 body.wakeup2{
     background-color:black;
     color:white;
@@ -92,7 +147,25 @@ body.wakeup2{
     }
 
 }
-
+/*-------------------------------------------------------------------------*/
+body.edible{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+    
+    a.dog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.dog:hover{
+        text-decoration: underline;
+    }
+}
+/*-------------------------------------------------------------------------*/
 body.burnt{
     background-color:black;
     color:white;
@@ -110,4 +183,283 @@ body.burnt{
         text-decoration: underline;
     }
 }
+/*-------------------------------------------------------------------------*/
+body.yum{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
 
+    a.dog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.dog:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+
+body.dog{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.savedog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.savedog:hover{
+        text-decoration: underline;
+    }
+
+    a.nodog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.nodog:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+    body.savedog{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.window{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.window:hover{
+        text-decoration: underline;
+    }
+
+    a.nodog{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.nodog:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+
+   body.nodog{
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.nodog2{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.nodog2:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+
+   body.nodog2 {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.notsatisfied{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.notsatisfied:hover{
+        text-decoration: underline;
+    }
+}
+
+
+/*-------------------------------------------------------------------------*/
+
+   body.notsatisfied {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.index{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.index:hover{
+        text-decoration: underline;
+    }
+}
+
+/*--------------------------------------------------------------------------------------------------------------------*/
+
+   body.window {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.storm{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.storm:hover{
+        text-decoration: underline;
+    }
+
+    a.wind{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.wind:hover{
+        text-decoration: underline;
+    }
+
+    a.talk{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.talk:hover{
+        text-decoration: underline;
+    }
+
+}
+
+/*-------------------------------------------------------------------------*/
+
+
+   body.give {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.storm{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.storm:hover{
+        text-decoration: underline;
+    }
+
+    a.sure{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.sure:hover{
+        text-decoration: underline;
+    }
+
+}
+
+/*-------------------------------------------------------------------------*/
+
+   body.talk {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.satisfied{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.satisfied:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+
+   body.satisfied {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.index{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.index:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+
+   body.storm {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.satisfied{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.satisfied:hover{
+        text-decoration: underline;
+    }
+}
+
+/*-------------------------------------------------------------------------*/
+ body.wind {
+    background-color:black;
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.notsatisfied{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.notsatisfied:hover{
+        text-decoration: underline;
+    }
+}
