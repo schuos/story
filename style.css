@@ -678,6 +678,101 @@ body.dog2{
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
 
+    a.P1{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.P1:hover{
+        text-decoration: underline;
+    }
+}
+
+body.P1{
+    background-color: rgb(73, 73, 73);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.P2{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.P2:hover{
+        text-decoration: underline;
+    }
+
+}
+
+
+body.P2{
+    background-color: rgb(73, 73, 73);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.P3{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.P3:hover{
+        text-decoration: underline;
+    }
+
+}
+
+body.P3{
+    background-color: rgb(73, 73, 73);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.P4{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.P4:hover{
+        text-decoration: underline;
+    }
+
+}
+
+body.P4{
+    background-color: rgb(73, 73, 73);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
+    a.P5{
+        color:rgb(153, 153, 153);
+        text-decoration: none;
+    }
+    a.P5:hover{
+        text-decoration: underline;
+    }
+
+}
+
+body.P5{
+    background-color: rgb(73, 73, 73);
+    color:white;
+    min-height:100vh;
+    margin:0;
+    display:grid;
+    place-items:center;
+    font-family: 'Courier New', Courier, monospace;
+
     a.home{
         color:rgb(153, 153, 153);
         text-decoration: none;
@@ -685,4 +780,7 @@ body.dog2{
     a.home:hover{
         text-decoration: underline;
     }
+
 }
+
+
